@@ -1,0 +1,5 @@
+Model,Doğruluk,Dengeli doğruluk,Kesinlik,Duyarlılık,Özgüllük,F1,ROC-AUC
+Hep 'hasta' diyen,0.7105,0.5,0.7105,1.0,0.0,0.8308,0.5
+Lojistik regresyon,0.7105,0.7514,0.9138,0.6543,0.8485,0.7626,0.7722
+Random forest,0.7018,0.6734,0.8219,0.7407,0.6061,0.7792,0.7497
+DNN,0.7105,0.7514,0.9138,0.6543,0.8485,0.7626,0.807

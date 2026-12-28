@@ -1,0 +1,7 @@
+Olcu,%95 alt,%95 üst
+AUC: Lojistik regresyon,0.6845,0.8543
+AUC: Random forest,0.6567,0.8401
+AUC: DNN,0.7244,0.8801
+Fark: Lojistik regresyon - Random forest,-0.037,0.0814
+Fark: Lojistik regresyon - DNN,-0.0781,0.0077
+Fark: Random forest - DNN,-0.123,0.0075
