@@ -1,5 +1,6 @@
 """
 Ödev 1: Bir regresyon probleminde ağ meta parametrelerinin ağ performansına etkisi
+Ad: Arda Mert İnce | No: 363425012
 Hedef: y = 1 + sin(pi * p / 4),  -2 <= p <= 2
 Ağ: Keras, çıkış katmanı 1 lineer nöron, 300 epoch, tam batch (81 örnek)
 Rastgele çekirdek: okul numarasının son 2 hanesi = 12
