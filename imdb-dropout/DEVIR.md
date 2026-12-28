@@ -1,7 +1,7 @@
 # Devir Notu: IMDB Dropout
 
 **Durum:** Notebook baştan sona iki kez hatasız çalıştı. En iyi epoch sonuçları ve dropout'lu modelin test sonuçları iki koşuda aynı çıktı. Dropout'suz modelin 12. epoch sonucu çok az oynadı (doğruluk 0.8622 ve 0.8623, kayıp 0.4312 ve 0.4364); belgelerdeki sayılar son koşudan.
-**Dal:** `imdb-dropout`. Birleştirme Arda'nın onayını bekliyor.
+**Dal:** `imdb-dropout`. `main`'e birleştirildi ([PR 3](https://github.com/ardamertin/derin-ogrenme/pull/3)).
 
 ## Bilinmesi gerekenler
 

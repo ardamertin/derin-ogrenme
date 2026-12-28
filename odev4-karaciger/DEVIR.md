@@ -1,7 +1,7 @@
 # Devir Notu: Ödev 4
 
 **Durum:** Notebook baştan sona hatasız çalıştı, iki koşuda aynı sonuçları verdi.
-**Dal:** `odev4-karaciger`. Birleştirme Arda'nın onayını bekliyor.
+**Dal:** `odev4-karaciger`. `main`'e birleştirildi ([PR 1](https://github.com/ardamertin/derin-ogrenme/pull/1)).
 
 ## Bilinmesi gerekenler
 
