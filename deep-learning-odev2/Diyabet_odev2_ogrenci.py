@@ -1,5 +1,6 @@
 """
 Ödev 2: Diyabet tahmini DNN - model değişikliklerinin performansa etkisi
+Ad: Arda Mert İnce | No: 363425012
 Hocanın örnek kodu (deep1.py) temel alınmıştır; her denemede yalnızca ilgili ayar değiştirilir.
 Sabit: 128-64-32 ReLU + Dropout(0.2), Adam, 10 epoch, batch 64, validation_split=0.2, eşik 0.5, seed 42
 Kullanım: python odev2.py <csv> <cikti_klasoru>
