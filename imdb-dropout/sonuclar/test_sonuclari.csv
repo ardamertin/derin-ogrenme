@@ -1,0 +1,5 @@
+Model,Durum,Epoch,Doğruluk,F1,ROC-AUC,Test kaybı
+Dropout'suz,Son epoch,12,0.8623,0.8599,0.9375,0.4364
+Dropout'suz,En iyi epoch,2,0.8892,0.8908,0.9549,0.2725
+Dropout'lu,Son epoch,12,0.8429,0.8588,0.9424,0.5141
+Dropout'lu,En iyi epoch,2,0.8839,0.8835,0.9539,0.2792
