@@ -4,6 +4,17 @@
 
 Dropout, eğitimde bazı nöronları rastgele kapatıp ezberlemeyi azaltmayı amaçlar. Aynı modeli önce dropout'suz, sonra dropout'lu (0.5) eğitip karşılaştırdım. `SEED = 12`.
 
+## 30 saniyede anlat
+Aynı yorum sınıflandırma ağını önce dropout'suz, sonra dropout'lu eğittim. Dropout bu deneyde test sonucunu iyileştirmedi; asıl fayda 2. epoch'ta durmaktan geldi.
+
+## Kodda nerede (`imdb_dropout.ipynb`)
+1. Veri ve temizlik, 2. Yazıyı sayıya çevirme, 3. `model_kur()` ve `egit()`, 4-5. İki eğitim, 6. Test ve bootstrap, 7. Grafikler, 8. Sonuç.
+
+## Hoca sorabilir
+- **Dropout ne?** Eğitimde nöronları rastgele kapatır; tahminde hepsi açıktır.
+- **Neden işe yaramadı?** Denemedim, tahminim: parametrelerin çoğu Embedding'de, dropout ise ondan sonra.
+- **Bootstrap ne?** Test örneklerini tekrar tekrar rastgele çekip farkın güven aralığına bakmak.
+
 ## Yöntem
 
 - Veri: repodaki `deep-learning-imdb/IMDB Dataset.csv`. 50.000 yorumdan tekrar eden 418'i silindi.
