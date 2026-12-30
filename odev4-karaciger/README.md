@@ -4,6 +4,18 @@
 
 Indian Liver Patient (ILPD) veri setinde lojistik regresyon, random forest ve küçük bir derin sinir ağını (DNN) karşılaştırdım. `SEED = 12`.
 
+## 30 saniyede anlat
+Kan değerlerinden karaciğer hastalığı tahmini için üç modeli karşılaştırdım. Sinir ağının testteki AUC'si en yüksekti ama fark kesin değil; daha basit olan lojistik regresyonu seçtim.
+
+## Kodda nerede (`odev4_karaciger.ipynb`)
+1-2. Veri ve temizlik, 3. `on_isleme()`, 4. Modeller (`dnn_kur()`, `tahmin_et()`), 5. Ölçütler, 6. 5-Fold, 7. Test, 8. Grafikler, 9. Etkili özellikler, 10. Sonuç.
+
+## Hoca sorabilir
+- **AUC ne?** Hasta ile sağlamı ayırma gücü (0.5 rastgele, 1 kusursuz).
+- **Dengeli doğruluk neden?** Verinin yaklaşık %71'i hasta; düz doğruluk yanıltıyor.
+- **log1p neden?** Birkaç çok büyük değerin etkisini azaltmak için.
+- **Erken durdurma ne?** Doğrulama kaybı 20 epoch düşmezse eğitim durur.
+
 ## Yöntem
 
 - 583 satırdan birebir tekrar eden 13 satır silindi, 570 kaldı.
